@@ -1,23 +1,22 @@
 {
-  "attempted_at": "2026-11-30T03:28:25.914243+00:00",
+  "attempted_at": "2026-12-01T10:57:40.279884+00:00",
   "sources": [
     {
       "name": "GitHub Blog",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "name": "Cloudflare Blog",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "Google AI Blog",
       "ok": true,
-      "count": 0
+      "count": 2
     }
   ],
-  "ok": false,
-  "warnings": [],
-  "message": "No recent items collected; previous news retained"
+  "ok": true,
+  "warnings": []
 }
