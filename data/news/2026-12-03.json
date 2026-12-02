@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T17:28:36.780970+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "3b737076aa85219a",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "summary": "Varlock은 환경 변수에 대한 구조화된 스키마 검증과 보안 가드레일을 제공하기 위해 Cloudflare에 합류합니다. 양사는 로컬 개발, 프로덕션, AI 워크플로 전반에서 비밀 정보를 보호하기 위한 개방형 표준을 함께 구축하고 있습니다.",
+      "summary_kind": "ai",
+      "title_ko": "Varlock이 Cloudflare에 합류합니다"
+    },
+    {
+      "id": "2095bf3e0f1c4325",
+      "title": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-01T01:04:14+00:00",
+      "excerpt": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe. Here's what the research shows…",
+      "summary": "Anthropic은 포스트 양자 암호의 기반이 되는 격자 문제에 대한 새로운 수학을 발표했다. 공격에는 아직 존재하지 않는 양자 컴퓨터와 은하의 수명보다 더 긴 실행 시간이 필요하며, 암호화된 데이터와 인터넷 연결은 여전히 안전하다고 한다.",
+      "summary_kind": "ai",
+      "title_ko": "포스트 양자 암호는 여전히 안전하다"
+    },
+    {
+      "id": "b972b6e5c46914ab",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-11-30T17:30:00+00:00",
+      "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
+      "summary": "Copilot 코드 리뷰가 독립적인 AI 리뷰어들을 결합해 더 적은 노이즈로 더 많은 버그를 찾는 방식을 소개한다.",
+      "summary_kind": "ai",
+      "title_ko": "더 많은 에이전트, 더 적은 사각지대: GitHub Copilot 코드 리뷰 내부"
+    },
+    {
+      "id": "4fa80021a48c6614",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "excerpt": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "summary": "발췌문은 Google Antigravity 리드 Varun Mohan의 인물 사진을 묘사합니다. 야외에서 안경과 짙은 초록색 니트 폴로 셔츠를 입고 미소 짓고 있습니다.",
+      "summary_kind": "ai",
+      "title_ko": "에이전트가 소프트웨어 공학을 어떻게 재편하고 있는가"
+    },
+    {
+      "id": "bf01440d21fc771b",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-11-30T16:00:00+00:00",
+      "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open…",
+      "summary": "더 많은 저장소가 취약점 보고를 위한 비공개 채널을 열고 있으며, 연구자들도 이를 기록적인 규모로 활용하고 있다. 데이터는 도입 현황, 응답 시간, 보안 권고 메타데이터, 그리고 앞으로의 과제를 보여준다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub에서 비공개 취약점 보고가 오픈소스 보안을 바꾸고 있다"
+    },
+    {
+      "id": "a5b261eb143af56b",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "summary": "새 설정을 통해 AI 학습에서 제외하면서도 Search, Maps, Shopping 기록은 유지할 수 있습니다. 설정을 업데이트하라는 안내입니다.",
+      "summary_kind": "ai",
+      "title_ko": "Search Services 기록에 대한 새로운 모델 학습 제어를 출시합니다."
+    }
+  ]
+}

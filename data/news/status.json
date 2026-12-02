@@ -1,5 +1,5 @@
 {
-  "attempted_at": "2026-12-01T10:57:40.279884+00:00",
+  "attempted_at": "2026-12-02T17:28:36.780970+00:00",
   "sources": [
     {
       "name": "GitHub Blog",
@@ -9,7 +9,7 @@
     {
       "name": "Cloudflare Blog",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "Google AI Blog",

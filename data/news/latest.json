@@ -1,8 +1,20 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T10:57:40.279884+00:00",
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T17:28:36.780970+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "3b737076aa85219a",
+      "title": "Varlock is joining Cloudflare",
+      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-02T14:00:00+00:00",
+      "excerpt": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
+      "summary": "Varlock은 환경 변수에 대한 구조화된 스키마 검증과 보안 가드레일을 제공하기 위해 Cloudflare에 합류합니다. 양사는 로컬 개발, 프로덕션, AI 워크플로 전반에서 비밀 정보를 보호하기 위한 개방형 표준을 함께 구축하고 있습니다.",
+      "summary_kind": "ai",
+      "title_ko": "Varlock이 Cloudflare에 합류합니다"
+    },
     {
       "id": "2095bf3e0f1c4325",
       "title": "Post-quantum cryptography is still safe",
@@ -16,14 +28,14 @@
       "title_ko": "포스트 양자 암호는 여전히 안전하다"
     },
     {
-      "id": "38e7f0747aa5534c",
+      "id": "b972b6e5c46914ab",
       "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
       "source": "GitHub Blog",
       "category": "개발",
       "published_at": "2026-11-30T17:30:00+00:00",
       "excerpt": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog.",
-      "summary": "Copilot 코드 리뷰가 여러 독립적인 AI 리뷰어를 결합해 더 적은 잡음으로 더 많은 버그를 찾는 방식을 설명한다. 이 글은 The GitHub Blog에 처음 게시되었다.",
+      "summary": "Copilot 코드 리뷰가 독립적인 AI 리뷰어들을 결합해 더 적은 노이즈로 더 많은 버그를 찾는 방식을 소개한다.",
       "summary_kind": "ai",
       "title_ko": "더 많은 에이전트, 더 적은 사각지대: GitHub Copilot 코드 리뷰 내부"
     },
@@ -40,16 +52,16 @@
       "title_ko": "에이전트가 소프트웨어 공학을 어떻게 재편하고 있는가"
     },
     {
-      "id": "dd4f35e3c7e9d2fd",
+      "id": "bf01440d21fc771b",
       "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
       "source": "GitHub Blog",
       "category": "개발",
       "published_at": "2026-11-30T16:00:00+00:00",
       "excerpt": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. The post Private vulnerability reporting is reshaping open…",
-      "summary": "더 많은 저장소가 취약점 보고를 위한 비공개 채널을 열고 있으며, 연구자들도 이를 기록적인 규모로 활용하고 있다. 이 데이터는 채택 현황, 응답 시간, 보안 권고 메타데이터, 그리고 앞으로의 과제를 보여준다.",
+      "summary": "더 많은 저장소가 취약점 보고를 위한 비공개 채널을 열고 있으며, 연구자들도 이를 기록적인 규모로 활용하고 있다. 데이터는 도입 현황, 응답 시간, 보안 권고 메타데이터, 그리고 앞으로의 과제를 보여준다.",
       "summary_kind": "ai",
-      "title_ko": "개인 취약점 보고가 GitHub의 오픈소스 보안을 재편하고 있다"
+      "title_ko": "GitHub에서 비공개 취약점 보고가 오픈소스 보안을 바꾸고 있다"
     },
     {
       "id": "a5b261eb143af56b",
