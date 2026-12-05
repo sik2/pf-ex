@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "attempted_at": "2026-12-04T11:04:47.163668+00:00",
+  "attempted_at": "2026-12-05T03:39:50.629898+00:00",
   "articles": [
     {
       "id": "75e5dd0c4a7c72c1",
@@ -11,7 +11,7 @@
     {
       "id": "d6b6a32a1b442e60",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 18
     },
     {
@@ -23,7 +23,7 @@
     {
       "id": "ec7310aae10d9a16",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 29
     },
     {
