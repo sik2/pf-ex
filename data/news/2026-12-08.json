@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:44:45.177109+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "e247d10d144848f4",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "excerpt": "Abstract intersecting boxes",
+      "summary": "추상적인 겹치는 상자들입니다.",
+      "summary_kind": "ai",
+      "title_ko": "Google과 Kaggle의 새로운 AI 평가 집중 과정에 참여하세요"
+    },
+    {
+      "id": "a0bc238f53fc8d13",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear…",
+      "summary": "Copilot Fusion은 에이전트 기반 코딩 작업의 매 턴마다 사용할 모델, 워크플로, 추론 노력을 선택한다. 이를 어떻게 만들었는지와 Artificial Analysis Coding Agent Index에서 1위를 차지한 내용이 소개된다.",
+      "summary_kind": "ai",
+      "title_ko": "Copilot Fusion: 코딩 에이전트 1위, 비용은 3분의 1"
+    }
+  ]
+}

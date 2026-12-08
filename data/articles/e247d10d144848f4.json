@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "e247d10d144848f4",
+  "title": "Google과 Kaggle의 새로운 AI 평가 집중 과정에 참여하세요",
+  "original_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+  "published_at": "2026-12-07T18:00:00+00:00",
+  "translated_at": "2026-12-08T07:44:51.066181+00:00",
+  "source_hash": "912197b138476d11e79e4a2dd98db029cfb19277f9af89e1dafcbaa9154881f0",
+  "paragraph_count": 4,
+  "paragraphs": [
+    "Google과 Kaggle의 새로운 AI 평가 인텐시브에 참여하세요",
+    "200만 명이 넘는 학습자들이 Kaggle과 함께하는 우리의 5일 AI 인텐시브 과정을 수강했습니다. 이제 우리는 AI 에이전트를 배포한 뒤 모든 팀이 묻는 질문, 즉 ‘이게 정말 작동하는가?’에 대한 새로운 과정을 시작합니다. 5일 AI 평가 인텐시브는 2027년 1월 25일부터 29일까지 무료로 진행됩니다.",
+    "이 과정은 에이전트를 배포한 개발자와 AI 엔지니어를 대상으로 하며, 감각적인 판단에서 벗어나 엄격하고 반복 가능한 평가로 나아가고자 하는 사람들을 위한 것입니다. 공개 Kaggle 벤치마크를 만든 팀과 함께 Google 연구원 및 엔지니어들이 제작했으며, 플랫폼에 종속되지 않기 때문에 여러분이 배우는 내용은 어떤 모델, 프레임워크 또는 스택에도 적용할 수 있습니다. 과정의 각 날은 백서, 함께 듣는 팟캐스트와 코딩 랩, 실제 Kaggle 벤치마크 사례 연구, 그리고 라이브스트림으로 구성됩니다. 과정을 마치면, 무엇이 중요한지를 측정하고 사용자가 문제를 알아채기 전에 실패를 포착하는, 여러분의 에이전트를 위한 평가를 구축할 준비가 되어 있을 것입니다.",
+    "웹사이트에서 이 과정에 등록할 수 있습니다."
+  ]
+}

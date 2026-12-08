@@ -1,55 +1,31 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T03:17:12.459673+00:00",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:44:45.177109+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "id": "75e5dd0c4a7c72c1",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "id": "e247d10d144848f4",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "source": "Google AI Blog",
       "category": "AI",
-      "published_at": "2026-12-03T18:00:00+00:00",
-      "excerpt": "Mid-conversation instruction and tool changes preview",
-      "summary": "대화 도중 지침과 도구를 변경하는 기능의 미리보기입니다.",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "excerpt": "Abstract intersecting boxes",
+      "summary": "추상적인 겹치는 상자들입니다.",
       "summary_kind": "ai",
-      "title_ko": "Gemini API에 대화 중 지침 도입"
+      "title_ko": "Google과 Kaggle의 새로운 AI 평가 집중 과정에 참여하세요"
     },
     {
-      "id": "d6b6a32a1b442e60",
-      "title": "The latest AI news we announced in November 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-03T17:00:00+00:00",
-      "excerpt": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-      "summary": "이미지 카드들 사이를 이동하는 영웅 에셋을 보여주는 iframe입니다. 다양한 AI 뉴스 업데이트를 나타내는 이미지 카드들이 보입니다.",
+      "id": "a0bc238f53fc8d13",
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-07T16:54:29+00:00",
+      "excerpt": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appear…",
+      "summary": "Copilot Fusion은 에이전트 기반 코딩 작업의 매 턴마다 사용할 모델, 워크플로, 추론 노력을 선택한다. 이를 어떻게 만들었는지와 Artificial Analysis Coding Agent Index에서 1위를 차지한 내용이 소개된다.",
       "summary_kind": "ai",
-      "title_ko": "2026년 11월에 발표한 최신 AI 뉴스"
-    },
-    {
-      "id": "3a538bff38163b68",
-      "title": "3 Gemini holiday trends — and prompts to try",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-03T14:00:00+00:00",
-      "excerpt": "Three angled card overlays side-by-side: wrapped holiday presents under a tree on the left, a person taking a photo of cooking ingredients with a smartphone in the center, and a view of a city from an airplane window with a text prompt on the right.",
-      "summary": "포장된 선물, 스마트폰으로 촬영한 요리 재료, 비행기 창문 너머 도시 풍경이 담긴 카드형 이미지가 나란히 배치되어 있다.",
-      "summary_kind": "ai",
-      "title_ko": "3가지 제미니 연말연시 트렌드와 시도해볼 프롬프트"
-    },
-    {
-      "id": "ec7310aae10d9a16",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Cloudflare Blog",
-      "category": "인프라",
-      "published_at": "2026-12-03T12:13:29+00:00",
-      "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "summary": "Cloudflare는 업계가 양자내성 암호로 전환하도록 돕는 데 거의 10년을 썼다. AI로 가속된 연구로 전환이 더 시급해지면서 완전한 양자내성 전환 목표 시점을 2029년에서 2027년으로 앞당겼다.",
-      "summary_kind": "ai",
-      "title_ko": "프로젝트 퀀텀 점프: Cloudflare는 2027년에 완전히 양자내성으로 전환할 예정이다"
+      "title_ko": "Copilot Fusion: 코딩 에이전트 1위, 비용은 3분의 1"
     }
   ]
 }
