@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "c876d96cc3a8eb73",
+  "title": "2027년을 계획하기 전에 2026년에 무엇이 효과가 있었는지 Ask Advisor로 확인하세요, Google Analytics에서.",
+  "original_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+  "published_at": "2026-12-08T17:00:00+00:00",
+  "translated_at": "2026-12-09T06:48:09.722642+00:00",
+  "source_hash": "75cbd11f7c7a6989bcb8198f074833f3d4a87cc22450a252961dd2dc074bfb51",
+  "paragraph_count": 5,
+  "paragraphs": [
+    "2027년 계획을 세우기 전에 2026년에 무엇이 효과적이었는지 Google Analytics의 Ask Advisor로 확인해 보세요.",
+    "2027년 계획을 확정하기 전에, 2026년에 실제로 무엇이 효과적이었는지, 그리고 그 이유가 무엇인지 알아보세요. Google Analytics의 Ask Advisor는 Gemini 기능을 기반으로 구축된 에이전트형 대화 경험으로, 한 해를 마무리하며 명확한 배움과 인사이트를 발견하도록 돕는 연말 검토 파트너입니다.",
+    "예를 들어, \"2026년 월별 수익과 전환율이 가장 높은 연령대는 무엇인가요?\"라고 물을 수 있습니다. 그런 다음 \"사이버 위크 동안 전체 퍼널 전환율이 왜 떨어졌고, 쇼핑객들은 어디에서 이탈했나요?\"라고 이유를 물어보세요. Ask Advisor는 단순히 보고만 하는 것이 아니라 변화를 진단해 주며, 후속 질문을 계속해 더 많은 것을 배울 수 있습니다.",
+    "내년을 내다보고 있다면, 그냥 \"오디언스를 어떻게 만들 수 있나요?\" 또는 \"데이터 스트림이 몇 개인가요?\"라고 물어보세요.",
+    "Ask Advisor는 영어권 속성에 대해 Google Analytics에서 베타로 제공됩니다. 더 많은 프롬프트 작성 팁은 Help Center에서 확인하세요."
+  ]
+}

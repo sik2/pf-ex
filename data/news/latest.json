@@ -1,8 +1,56 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T07:44:45.177109+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T06:47:47.202654+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "03c2db5bfcdf675f",
+      "title": "Secure your repository in two minutes with gh secure",
+      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-08T20:06:26+00:00",
+      "excerpt": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog.",
+      "summary": "gh secure는 공개 저장소의 핵심 보안 설정을 한 번에 켜주는 무료 명령줄 확장입니다. 이 글은 The GitHub Blog에 처음 게재되었습니다.",
+      "summary_kind": "ai",
+      "title_ko": "gh secure로 2분 만에 저장소를 보호하세요"
+    },
+    {
+      "id": "70b5f85577803d02",
+      "title": "Making sites using Cloudflare easier to find",
+      "url": "https://blog.cloudflare.com/ai-discovery/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-08T19:06:08+00:00",
+      "excerpt": "Our pilot helped discover hundreds of millions of new pages using just 1% of our network. Now we're bringing the same benefit to every site using Cloudflare.",
+      "summary": "파일럿을 통해 전체 네트워크의 1%만 사용해도 수억 개의 새로운 페이지를 발견할 수 있음을 확인했다. 이제 같은 혜택을 Cloudflare를 사용하는 모든 사이트에 제공한다.",
+      "summary_kind": "ai",
+      "title_ko": "Cloudflare를 사용한 사이트를 더 쉽게 찾을 수 있게 하기"
+    },
+    {
+      "id": "8930167b62139fb9",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "summary": "Google Search에서 Nano Banana 3로 이미지를 만들고 편집할 수 있습니다. 정교한 단계별 편집과 투명 배경을 제공합니다.",
+      "summary_kind": "ai",
+      "title_ko": "Search에서 Nano Banana 3로 이미지를 만들고 편집하세요. 지금까지 가장 뛰어난 이미지 모델입니다."
+    },
+    {
+      "id": "c876d96cc3a8eb73",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "summary": "Google Analytics의 Ask Advisor로 2026년 결과를 검토하세요. 대화형 Gemini 인사이트를 활용해 성과를 진단하고 자세한 내용을 확인할 수 있습니다.",
+      "summary_kind": "ai",
+      "title_ko": "2027년을 계획하기 전에 2026년에 무엇이 효과가 있었는지 Ask Advisor로 확인하세요, Google Analytics에서."
+    },
     {
       "id": "e247d10d144848f4",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
