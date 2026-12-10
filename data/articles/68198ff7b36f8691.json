@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "68198ff7b36f8691",
+  "title": "우리는 정책 입안자를 위한 AI 연구 어시스턴트를 공동 설계하고 있습니다.",
+  "original_title": "We’re co-designing an AI research assistant for policymakers.",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+  "published_at": "2026-12-09T17:00:00+00:00",
+  "translated_at": "2026-12-10T10:28:28.404422+00:00",
+  "source_hash": "222684323aebd9cc42dcc351ab259b2b9e405e135e79ece384370d081fd25c3c",
+  "paragraph_count": 6,
+  "paragraphs": [
+    "우리는 정책 입안자를 위한 AI 연구 보조 도구를 공동 설계하고 있습니다.",
+    "Google Research는 남아프리카공화국 대통령실 및 Stellenbosch University의 Policy Innovation Lab과 협력해, 정책 입안자를 위한 초기 단계 AI 연구 보조 도구인 Policy Compass를 공동 설계하고 있습니다.",
+    "프리토리아에서 출범한 2년간의 연구 파트너십과 리빙랩을 통해, 우리 팀은 실제 정책 사례에 대해 대통령실 관계자들과 함께 작업하고 있습니다. 함께 우리는 정책 입안자들이 초안 정책을 실제 공공 데이터와 대조해 검증하고, 의사결정자에게 전달되기 전에 잠재적인 경제적 영향을 평가할 수 있는 방법을 탐색하고 있습니다.",
+    "또한 Google Earth AI의 지리공간 모델이 비공식 경제의 활동과 같이 기존 정부 데이터가 놓칠 수 있는 부분을 어떻게 포착할 수 있는지도 살펴보고 있습니다.",
+    "안전장치는 처음부터 내장되어 있습니다. 공공 데이터만 사용하고, 모든 결과에는 추적 가능한 출처를 두며, 모든 결정은 사람에게 남습니다. AI는 선장이 아니라 나침반 역할을 합니다.",
+    "Policy Compass와 남아프리카공화국에서 진행 중인 우리의 더 넓은 AI 이니셔티브에 대해 Google Africa 블로그에서 자세히 읽어보세요."
+  ]
+}
