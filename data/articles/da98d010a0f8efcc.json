@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "da98d010a0f8efcc",
+  "title": "Search Live가 음성 대화를 위한 새로운 시각적 응답을 추가한다.",
+  "original_title": "Search Live adds new visual responses for your voice conversations.",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+  "published_at": "2026-12-10T17:00:00+00:00",
+  "translated_at": "2026-12-11T11:35:58.764727+00:00",
+  "source_hash": "ab03b8127c23bdfd434b7bed69b5e9f01ba7bbdb58c4954c35e98bc7e3aff8e9",
+  "paragraph_count": 5,
+  "paragraphs": [
+    "Search Live에 음성 대화에 새 시각적 응답이 추가됩니다.",
+    "Search Live는 질문을 하고 생각을 말로 풀어가기에 아주 좋지만, 때로는 정보를 시각적으로 보는 것도 도움이 됩니다. 새로운 Gemini 4 Live 모델 덕분에, 이제 Search Live는 음성 대화를 보완하는 화면상의 한눈에 보기 쉬운 시각적 응답을 제공합니다.",
+    "진저브레드 하우스를 만드는 데 도움이 필요하거나, 지역 상점에서 스웨이드 재킷 수선을 맡기고 싶을 수도 있습니다. Google 앱(Android 및 iOS에서 사용 가능)에서 Live 아이콘을 탭하고 비디오를 활성화한 다음 질문해 보세요.",
+    "Search와 대화하는 동안, 관련 웹 링크와 함께 핵심 세부 정보가 화면에 실시간으로 나타나 더 깊이 확인할 수 있습니다. 화면에 표시되는 텍스트와 시각 자료는 질문에 맞춰 제공되며, 대화를 방해하지 않고도 단계별 안내, 비교, 지역 상점 목록 같은 내용을 빠르게 참고할 수 있게 해줍니다.",
+    "이번 업데이트는 이제 전 세계에서 사용할 수 있으므로 오늘 바로 시도해 볼 수 있습니다. 1"
+  ]
+}

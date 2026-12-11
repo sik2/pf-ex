@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "7ece8811cec0e5df",
+  "title": "SynthID Detector의 새로운 업데이트",
+  "original_title": "New updates to SynthID Detector",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+  "published_at": "2026-12-10T17:00:00+00:00",
+  "translated_at": "2026-12-11T11:35:52.585926+00:00",
+  "source_hash": "d4690893b18a1f2ba3c41b503dbe7103e4fd6d1b07c830639c20eeb419a35320",
+  "paragraph_count": 2,
+  "paragraphs": [
+    "SynthID Detector의 새로운 업데이트",
+    "이제 SynthID Detector는 Google과 파트너사들(예: OpenAI, NVIDIA, Kakao, Apple, 그리고 새로운 파트너 HeyGen)의 눈에 보이지 않는 SynthID 워터마크와 함께, 업로드된 이미지, 비디오, 오디오에 대해 C2PA 콘텐츠 자격 증명(Content Credentials)도 확인하여 한곳에서 더 많은 맥락을 제공합니다. 오늘 Google Cloud는 또한 이미지용 Verify AI API를 정식 출시하여, C2PA 콘텐츠 자격 증명과 더 폭넓은 AI 이미지 탐지를 하나의 API로 통합합니다."
+  ]
+}

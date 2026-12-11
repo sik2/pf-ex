@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "status": "ready",
+  "id": "2ffb2d4390ec3e1f",
+  "title": "미국 농부들을 지원하기 위한 농업협회와의 협력",
+  "original_title": "Our work with the Farm Bureau to support U.S. farmers",
+  "source": "Google AI Blog",
+  "source_url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+  "published_at": "2026-12-10T16:00:00+00:00",
+  "translated_at": "2026-12-11T11:36:06.882138+00:00",
+  "source_hash": "b8ffab35f00f8da872a01c4f5606d7d4e7a9948b017b0882f3a555b31139252d",
+  "paragraph_count": 14,
+  "paragraphs": [
+    "미국 농민을 지원하기 위한 Farm Bureau와의 협력",
+    "오늘 우리는 American Farm Bureau Federation(AFBF)과의 다년 파트너십을 발표합니다. AFBF 및 각 주와 카운티의 농장국과 함께, 우리는 다음 네 가지 이니셔티브에 집중할 것입니다:",
+    "- 2027 AFBF Ag Innovation Challenge 후원: 우리는 2027 AFBF Agriculture Innovation Challenge의 최고 후원사로 참여할 예정입니다. 이 대회는 시급한 농업 과제에 대한 해결책을 개발하는 미국 농촌 스타트업을 소개하는 전국 규모의 비즈니스 경연대회입니다.",
+    "- 농촌 agtech 스타트업의 성장 지원: AFBF Ag Innovation Challenge의 일환으로, 우리는 대회 결선 진출자들에게 자금 지원, 기술 엔지니어링 멘토링, 그리고 결선 진출자 1곳당 최대 200,000달러의 Google Cloud 컴퓨팅 크레딧을 제공해 농촌 উদ্য업자들이 아이디어를 확장할 수 있도록 돕겠습니다.",
+    "- 일상적인 AI 및 디지털 역량 강화: 또한 AFBF 직원과 전국적인 회원 가정 네트워크가 Google AI Professional Certificate를 무료로 이용할 수 있도록 제공하고 있습니다. 이를 통해 농민들은 AI를 일상적인 운영에 활용하는 방법을 배우고, 사업을 운영하고 성장시키는 데 드는 시간을 절약할 수 있습니다.",
+    "- 지속적인 피드백 시스템 확대: 우리는 Google의 지역 운영과 기술에 대한 피드백을 수집하고 우려 사항을 해결하기 위한 조치를 취할 전담 내부 자원을 마련함으로써 주 및 카운티 농장국과의 관계를 확대하고 있습니다.",
+    "실질적인 성과 제공",
+    "이 파트너십을 통해 농민들은 날씨를 더 잘 추적하고, 수확량을 개선하며, 자연 자원을 보호하는 데 도움이 되는 여러 핵심 기술에 더 쉽게 접근할 수 있게 됩니다. 여기에는 Google Earth Engine과 WeatherNext 3를 통한 농장 맞춤형 인사이트는 물론, 물 관리, 토양 보전, 그리고 향상된 암석 풍화(enhanced rock weathering)와 바이오차(biochar) 같은 농업 기반 탄소 제거에 대한 투자도 포함됩니다. 이 작업이 농민들에게 어떻게 도움이 되는지 소개합니다:",
+    "- 수확량 증대: Google Cloud AI와 머신러닝을 활용해, Vertex AI 기반의 Taranis와 Agrow Analytics 같은 정밀 agtech 플랫폼은 항공, 열, 기상, 토양 데이터를 결합해 농민들이 영양분 부족과 작물 스트레스를 조기에 파악하도록 돕고, 물·비료·화학 물질 낭비를 줄이면서 수확량을 보호합니다.",
+    "- 해충 피해로부터 작물 보호: Google.org의 보조금 지원과 무상 엔지니어링 Fellows의 도움으로 Wadhwani AI는 농민들이 해충 발생을 신속하게 발견하고 치료할 수 있도록 CottonAce 앱을 개발했습니다. 이를 통해 살충제 사용을 25% 줄이고 농민 수익을 20% 늘렸으며, 현재는 그 모델을 옥수수, 밀, 쌀 같은 주요 작물로 확대하고 있습니다.",
+    "- 스마트 보전으로 물 절약: 우리의 물 관리 이니셔티브를 통해 우리는 미국 내 재배자들과 Arable, N-Drip 같은 agtech 선도 기업과 직접 협력하고 있으며, 캐롤라이나 지역 20,000에이커에 스마트 관개 센서를 도입해 연간 5억 갤런 이상의 물을 절감하고, 네브래스카의 옥수수와 대두 재배지 1,000에이커를 마이크로 관개 시스템으로 전환하고 있습니다.",
+    "- 날씨 예보 개선: Google DeepMind의 GraphCast와 WeatherNext 3 모델은 시간 단위, 5km 단위의 지역 예보를 제공하고 있으며, Search, Maps, Earth Engine에서 최대 50% 더 정확한 강우 예측을 제공합니다. Google Research와 시카고대학교의 NeuralGCM 협력은 이미 한 달 앞선 파종 예보를 3,800만 명의 농민에게 제공해 예기치 못한 가뭄과 극한 기상으로부터 작물을 보호하는 데 도움을 주고 있습니다.",
+    "미국 농업과 함께 성장하기",
+    "농부와 목장주들의 목소리를 직접 듣고, 농촌 기업가들에게 투자하며, 그들의 필요에 맞는 실용적인 AI 도구를 제공함으로써, 우리는 오늘날 그리고 미래 세대에 걸쳐 미국 농업의 장기적 파트너가 되겠다는 약속을 지키고 있습니다."
+  ]
+}
