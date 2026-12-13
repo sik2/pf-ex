@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T11:52:22.619528+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T09:41:09.581746+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -122,30 +122,6 @@
       "summary": "2027년 1월 2일, 최근 법원 명령에 따라 Cloudflare는 벨기에 사용자에게 공용 DNS 리졸버 1.1.1.1 제공을 중단할 예정이다. 회사는 이것이 벨기에 인터넷 사용자들에게 미칠 영향과 개방된 인터넷에 대한 더 넓은 함의에 대해 우려하고 있다.",
       "summary_kind": "ai",
       "title_ko": "벨기에에서 1.1.1.1의 강제 철수"
-    },
-    {
-      "id": "7508621543cf5c8e",
-      "title": "GitHub availability report: November 2026",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "source": "GitHub Blog",
-      "category": "개발",
-      "published_at": "2026-12-10T01:36:41+00:00",
-      "excerpt": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog.",
-      "summary": "11월에 GitHub 서비스 전반에서 성능 저하를 초래한 5건의 사고가 발생했습니다. 이 글은 The GitHub Blog에 처음 게시되었습니다.",
-      "summary_kind": "ai",
-      "title_ko": "GitHub 가용성 보고서: 2026년 11월"
-    },
-    {
-      "id": "24af17d4f6e9c01a",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "excerpt": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "summary": "참여 중인 코딩 에이전트에서 Gemini 4를 직접 사용할 수 있다고 안내한다. Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, Pi가 예시로 표시된다.",
-      "summary_kind": "ai",
-      "title_ko": "자격 있는 코딩 에이전트에서 Google AI Ultra 요금제를 사용해 보세요"
     }
   ]
 }

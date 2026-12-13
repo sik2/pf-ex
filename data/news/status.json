@@ -1,20 +1,20 @@
 {
-  "attempted_at": "2026-12-12T11:52:22.619528+00:00",
+  "attempted_at": "2026-12-13T09:41:09.581746+00:00",
   "sources": [
     {
       "name": "GitHub Blog",
       "ok": true,
-      "count": 4
+      "count": 1
     },
     {
       "name": "Cloudflare Blog",
       "ok": true,
-      "count": 8
+      "count": 5
     },
     {
       "name": "Google AI Blog",
       "ok": true,
-      "count": 6
+      "count": 4
     }
   ],
   "ok": true,
