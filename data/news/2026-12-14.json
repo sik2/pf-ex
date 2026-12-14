@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T09:59:53.749254+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "136ecec649a432d2",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-11T15:59:41+00:00",
+      "excerpt": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "summary": "새로 공개된 암호학적 취약점으로 인해 포스트양자 암호로의 긴급한 전환이 필요해졌습니다. 브라우저는 2027년 3월부터 P-256 CA 키를 거부하기 시작하며, Cloudflare는 현재 도메인을 보호하고 추가 보안을 위한 조치를 제시합니다.",
+      "summary_kind": "ai",
+      "title_ko": "마감 시한을 앞두고: Cloudflare가 도메인의 암호화를 업그레이드하는 방법"
+    },
+    {
+      "id": "2facd0b0efac0786",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "excerpt": "We built Infire in Rust with disaggregated prefill over RDMA to push GPU efficiency, achieving up to 44% faster prefill than SGLang on Kimi K2.7 Code. Now, we’re open-sourcing it as a reference implementation and sharing what we learned.",
+      "summary": "Infire는 Rust로 만들었고, RDMA 기반의 분리형 prefill로 GPU 효율을 높여 Kimi K2.7 Code에서 SGLang보다 최대 44% 빠른 prefill을 달성했다고 한다. 이제 이를 참고 구현(reference implementation)으로 오픈소스화하며 그동안 얻은 점을 공유한다고 한다.",
+      "summary_kind": "ai",
+      "title_ko": "Infire 오픈소스화: Rust로 추론 엔진을 만들며 얻은 교훈"
+    }
+  ]
+}
