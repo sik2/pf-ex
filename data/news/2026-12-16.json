@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T16:02:37.131579+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "e1430ad15c8a9c93",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-15T16:00:00+00:00",
+      "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
+      "summary": "마이크로소프트 AI for Good Lab과의 새 분석에서 Copilot Fusion은 Terminal-Bench 4.1에서 시도당 추정 에너지 사용량이 차점자보다 41% 적었습니다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub Copilot Fusion이 코딩 에이전트 작업에서 에너지를 절약할 수 있는 방법"
+    },
+    {
+      "id": "3681d10be0013ba1",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "excerpt": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+      "summary": "발췌문에는 Google AI & Economy와 ‘AI in Science: Early insights’라는 문구가 들어간 그래픽 설명만 있으며, 과학자들의 AI 사용에 대한 구체적인 내용은 제시되지 않았다.",
+      "summary_kind": "ai",
+      "title_ko": "과학자들이 실제로 AI를 어떻게 사용하는지, 새로운 데이터에 따르면"
+    },
+    {
+      "id": "c5aed2515ead2fc7",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "excerpt": "Text \"AI & Economy ATLAS v2.0 2026\" over a wireframe globe shape. At the top right is the Google G",
+      "summary": "발췌문은 'AI & Economy ATLAS v2.0 2026'이라는 문구가 와이어프레임 지구본 모양 위에 표시된 이미지와, 오른쪽 상단의 Google G 일부를 설명한다.",
+      "summary_kind": "ai",
+      "title_ko": "6,000만 건의 AI 상호작용에서 배운 3가지"
+    },
+    {
+      "id": "44f76aa0187c8dc9",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-14T17:16:25+00:00",
+      "excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "summary": "AI 기반 공격은 이제 몇 분 만에 진행된다. 회사는 실시간 방어를 지원하는 방식을 명확히 하면서도 고객 개인정보 보호 약속은 유지하기 위해 약관을 업데이트했다.",
+      "summary_kind": "ai",
+      "title_ko": "다음 시대를 위한 구축: Cloudflare의 개인정보 처리방침 및 구독 계약 업데이트"
+    },
+    {
+      "id": "98404f0d39d690f3",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-14T14:00:00+00:00",
+      "excerpt": "Programmable Flow Protection is now GA for Magic Transit, letting you filter custom UDP traffic with C programs verified via pfp-verifier. Test logic locally, replay PCAPs, and roll out rules safely for gaming, media, QUIC, and VPNs.",
+      "summary": "Magic Transit에서 프로그래머블 플로우 보호 기능이 GA로 제공되어, pfp-verifier로 검증된 C 프로그램으로 맞춤형 UDP 트래픽을 필터링할 수 있습니다. 로컬에서 로직을 테스트하고 PCAP을 재생해 안전하게 규칙을 배포할 수 있습니다.",
+      "summary_kind": "ai",
+      "title_ko": "프로그래머블 플로우 보호 기능이 이제 정식 제공됩니다"
+    }
+  ]
+}
