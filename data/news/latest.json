@@ -1,8 +1,32 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-15T16:02:37.131579+00:00",
+  "generated_at": "2026-12-16T09:51:38.075904+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "472a13cd5b8ace52",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-15T18:00:00+00:00",
+      "excerpt": "a video showing the flow launch film",
+      "summary": "플로우 출시 영상을 보여주는 비디오이다.",
+      "summary_kind": "ai",
+      "title_ko": "구글 플로우에서 더 도움이 되는 창작 에이전트"
+    },
+    {
+      "id": "d479c9a88cf52121",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-15T17:30:00+00:00",
+      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
+      "summary": "발췌문은 3D 디지털 아트의 시각적 구성만 설명하며, 연구 가속이나 과학자 지원에 대한 내용은 담고 있지 않다. 반투명 유리 리본, 분자 격자 구조, 금색 막대, 구체가 돌 받침대 위에 배치된 이미지로 설명된다.",
+      "summary_kind": "ai",
+      "title_ko": "Gemini 4가 과학자들이 연구를 가속하는 데 어떻게 도움을 주고 있는가"
+    },
     {
       "id": "e1430ad15c8a9c93",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
