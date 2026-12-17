@@ -1,17 +1,47 @@
 {
-  "ok": true,
-  "attempted_at": "2026-12-16T09:52:03.912435+00:00",
+  "ok": false,
+  "attempted_at": "2026-12-17T02:31:24.297891+00:00",
   "articles": [
+    {
+      "id": "8b3ae0f2ad6b9568",
+      "ok": false,
+      "error": "ValueError",
+      "http_status": null
+    },
+    {
+      "id": "ebba7d7b1d91adf3",
+      "ok": true,
+      "cached": false,
+      "paragraphs": 48
+    },
+    {
+      "id": "5b5a97fd8aed472f",
+      "ok": true,
+      "cached": false,
+      "paragraphs": 80
+    },
+    {
+      "id": "5f9ed9728d5f8b83",
+      "ok": true,
+      "cached": false,
+      "paragraphs": 305
+    },
+    {
+      "id": "02ad8e7066738cfb",
+      "ok": true,
+      "cached": false,
+      "paragraphs": 68
+    },
     {
       "id": "472a13cd5b8ace52",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 11
     },
     {
       "id": "d479c9a88cf52121",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 35
     },
     {
@@ -35,7 +65,7 @@
     {
       "id": "44f76aa0187c8dc9",
       "ok": true,
-      "cached": true,
+      "cached": false,
       "paragraphs": 33
     },
     {
