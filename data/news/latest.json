@@ -1,8 +1,44 @@
 {
-  "date": "2026-12-18",
-  "generated_at": "2026-12-18T01:30:22.591599+00:00",
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T01:22:00.099130+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "60f468f820b84ff8",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-18T16:45:08+00:00",
+      "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "summary": "2026년 11월 18일 RIPE NCC가 갱신된 RPKI Trust Anchor 인증서를 게시하면서 일부 네트워크에서 RPKI 장애가 발생했다. 이 글은 그 장애가 BGP에 어떤 영향을 미쳤는지 살펴보고, 향후 완화 방안을 제안한다.",
+      "summary_kind": "ai",
+      "title_ko": "RPKI 장애 동안 BGP 관찰하기"
+    },
+    {
+      "id": "335585030f1da7f4",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "summary": "고급 설정에서 옵션을 구성하고 사용자 지정 CodeQL 쿼리를 추가하는 방법을 소개한다. 이 글은 GitHub Blog에 처음 게시되었다.",
+      "summary_kind": "ai",
+      "title_ko": "Code Scanning에 사용자 지정 CodeQL 쿼리 추가하기"
+    },
+    {
+      "id": "5deaeedc4f145dbf",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "summary": "2026년 연구 비주얼 콜라주에는 주방의 로봇, 벌새, 그리고 Gemini Neon과 Gemma 4를 위한 타일이 포함되어 있다.",
+      "summary_kind": "ai",
+      "title_ko": "구글의 2026년 되돌아보기: 에이전트 시대를 위한 연구 성과"
+    },
     {
       "id": "ef9e4bc38abeaba4",
       "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
@@ -110,42 +146,6 @@
       "summary": "약 3건 중 1건의 크롤러 요청은 이미 크롤러가 가진 것을 다시 가져옵니다. 무엇을 측정했는지, 왜 그런 일이 생기는지, 그리고 무엇이 크롤러가 변경이 있을 때만 다시 오도록 도울 수 있는지를 다룹니다.",
       "summary_kind": "ai",
       "title_ko": "그렇게 많은 크롤링이 낭비됩니다. 더 스마트하게 만드는 방법을 살펴봤습니다."
-    },
-    {
-      "id": "472a13cd5b8ace52",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "excerpt": "a video showing the flow launch film",
-      "summary": "플로우 출시 영상을 보여주는 비디오이다.",
-      "summary_kind": "ai",
-      "title_ko": "구글 플로우에서 더 도움이 되는 창작 에이전트"
-    },
-    {
-      "id": "d479c9a88cf52121",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-15T17:30:00+00:00",
-      "excerpt": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "summary": "발췌문은 3D 디지털 아트의 시각적 구성만 설명하며, 연구 가속이나 과학자 지원에 대한 내용은 담고 있지 않다. 반투명 유리 리본, 분자 격자 구조, 금색 막대, 구체가 돌 받침대 위에 배치된 이미지로 설명된다.",
-      "summary_kind": "ai",
-      "title_ko": "Gemini 4가 과학자들이 연구를 가속하는 데 어떻게 도움을 주고 있는가"
-    },
-    {
-      "id": "e1430ad15c8a9c93",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "개발",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog.",
-      "summary": "마이크로소프트 AI for Good Lab과의 새 분석에서 Copilot Fusion은 Terminal-Bench 4.1에서 시도당 추정 에너지 사용량이 차점자보다 41% 적었습니다.",
-      "summary_kind": "ai",
-      "title_ko": "GitHub Copilot Fusion이 코딩 에이전트 작업에서 에너지를 절약할 수 있는 방법"
     }
   ]
 }
