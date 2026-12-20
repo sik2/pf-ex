@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T01:22:00.099130+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:02:04.003617+00:00",
   "max_age_hours": 72,
   "items": [
     {
@@ -86,66 +86,6 @@
       "summary": "여러 예술 작품이 이어지는 스크롤형 콜라주에 대한 내용이다.",
       "summary_kind": "ai",
       "title_ko": "2026년 예술가들이 우리에게 창작 도구에 대해 가르쳐 준 것"
-    },
-    {
-      "id": "8b3ae0f2ad6b9568",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub Blog",
-      "category": "개발",
-      "published_at": "2026-12-16T17:31:44+00:00",
-      "excerpt": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
-      "summary": "이 단계별 가이드는 매일 사용하는 기술을 만들고 개선하는 데 도움을 줍니다. 해당 게시물은 GitHub Blog에 처음 게재되었습니다.",
-      "summary_kind": "ai",
-      "title_ko": "evals를 사용해 GitHub Copilot을 더 효과적으로 만드는 방법"
-    },
-    {
-      "id": "ebba7d7b1d91adf3",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google AI Blog",
-      "category": "AI",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "excerpt": "Gemini Titanium logo on a metallic blue background",
-      "summary": "금속성 파란 배경 위에 Gemini Titanium 로고가 보인다.",
-      "summary_kind": "ai",
-      "title_ko": "Gemini Titanium으로 사이버 방어의 최전선을 발전시키다"
-    },
-    {
-      "id": "5b5a97fd8aed472f",
-      "title": "A year in milliseconds: 2026 Radar Year in Review",
-      "url": "https://blog.cloudflare.com/radar-2026-year-in-review/",
-      "source": "Cloudflare Blog",
-      "category": "인프라",
-      "published_at": "2026-12-16T14:01:07+00:00",
-      "excerpt": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
-      "summary": "봇이 HTML 요청의 과반을 차지했고, 월드컵 결승전이 전 세계 트래픽에 영향을 미쳤으며, 스타링크가 지도의 더 먼 곳까지 도달했다. 인터넷은 더 안전해졌고, Cloudflare Radar는 2026년에 이런 변화들을 관측했다.",
-      "summary_kind": "ai",
-      "title_ko": "밀리초로 본 한 해: 2026 Radar 연례 검토"
-    },
-    {
-      "id": "5f9ed9728d5f8b83",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "source": "Cloudflare Blog",
-      "category": "인프라",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "excerpt": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
-      "summary": "정적 키 없이 Workers를 AWS, Google Cloud, Anthropic, OpenAI에 인증할 수 있다. OIDC JWT나 단기 접근 토큰을 코드, 로그, 종속성에 노출하지 않는다.",
-      "summary_kind": "ai",
-      "title_ko": "작업자가 본 적 없는 OIDC 토큰은 유출할 수 없다: Workers용 OIDC 바인딩"
-    },
-    {
-      "id": "02ad8e7066738cfb",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "source": "Cloudflare Blog",
-      "category": "인프라",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "excerpt": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
-      "summary": "약 3건 중 1건의 크롤러 요청은 이미 크롤러가 가진 것을 다시 가져옵니다. 무엇을 측정했는지, 왜 그런 일이 생기는지, 그리고 무엇이 크롤러가 변경이 있을 때만 다시 오도록 도울 수 있는지를 다룹니다.",
-      "summary_kind": "ai",
-      "title_ko": "그렇게 많은 크롤링이 낭비됩니다. 더 스마트하게 만드는 방법을 살펴봤습니다."
     }
   ]
 }

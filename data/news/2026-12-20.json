@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T01:02:04.003617+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "60f468f820b84ff8",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-18T16:45:08+00:00",
+      "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
+      "summary": "2026년 11월 18일 RIPE NCC가 갱신된 RPKI Trust Anchor 인증서를 게시하면서 일부 네트워크에서 RPKI 장애가 발생했다. 이 글은 그 장애가 BGP에 어떤 영향을 미쳤는지 살펴보고, 향후 완화 방안을 제안한다.",
+      "summary_kind": "ai",
+      "title_ko": "RPKI 장애 동안 BGP 관찰하기"
+    },
+    {
+      "id": "335585030f1da7f4",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
+      "summary": "고급 설정에서 옵션을 구성하고 사용자 지정 CodeQL 쿼리를 추가하는 방법을 소개한다. 이 글은 GitHub Blog에 처음 게시되었다.",
+      "summary_kind": "ai",
+      "title_ko": "Code Scanning에 사용자 지정 CodeQL 쿼리 추가하기"
+    },
+    {
+      "id": "5deaeedc4f145dbf",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "summary": "2026년 연구 비주얼 콜라주에는 주방의 로봇, 벌새, 그리고 Gemini Neon과 Gemma 4를 위한 타일이 포함되어 있다.",
+      "summary_kind": "ai",
+      "title_ko": "구글의 2026년 되돌아보기: 에이전트 시대를 위한 연구 성과"
+    },
+    {
+      "id": "ef9e4bc38abeaba4",
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-17T23:34:10+00:00",
+      "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appea…",
+      "summary": "GitHub Copilot Day에서 나온 주요 질문들에 대한 답을 다룬 글이다. Copilot Fusion의 모델 선택, 코드 리뷰 미세 조정, 자동화 구축, AI 비용 예측 가능성 등이 언급된다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub Copilot Fusion이 모델을 선택하는 방식과 GitHub Copilot Day에서 나온 다른 질문들"
+    },
+    {
+      "id": "c55ac896ce09b958",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "excerpt": "EmbeddingGemma for Biomedicine",
+      "summary": "생물의학을 위한 EmbeddingGemma를 소개한다.",
+      "summary_kind": "ai",
+      "title_ko": "생물의학을 위한 EmbeddingGemma 소개"
+    },
+    {
+      "id": "e5453592470cc1df",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "excerpt": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "summary": "새 Google Finance 앱이 iOS에서 제공된다. 포트폴리오를 실시간 데이터로 추적하고 AI 인사이트를 바로 확인할 수 있다.",
+      "summary_kind": "ai",
+      "title_ko": "iOS에서 실시간 시장 데이터와 즉시 인사이트를 제공하는 새 Google Finance 앱을 사용해 보세요."
+    },
+    {
+      "id": "5780ebee5f59eacf",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "excerpt": "Scrolling collage of various artistic works",
+      "summary": "여러 예술 작품이 이어지는 스크롤형 콜라주에 대한 내용이다.",
+      "summary_kind": "ai",
+      "title_ko": "2026년 예술가들이 우리에게 창작 도구에 대해 가르쳐 준 것"
+    }
+  ]
+}
