@@ -1,43 +1,55 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T01:17:52.521802+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T03:21:22.297031+00:00",
   "max_age_hours": 72,
   "items": [
     {
-      "id": "60f468f820b84ff8",
-      "title": "Observing BGP during an RPKI outage",
-      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
-      "source": "Cloudflare Blog",
-      "category": "인프라",
-      "published_at": "2026-12-18T16:45:08+00:00",
-      "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
-      "summary": "2026년 11월 18일 RIPE NCC가 갱신된 RPKI Trust Anchor 인증서를 게시하면서 일부 네트워크에서 RPKI 장애가 발생했다. 이 글은 그 장애가 BGP에 어떤 영향을 미쳤는지 살펴보고, 향후 완화 방안을 제안한다.",
-      "summary_kind": "ai",
-      "title_ko": "RPKI 장애 동안 BGP 관찰하기"
-    },
-    {
-      "id": "335585030f1da7f4",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "id": "48857fa8de9b8c02",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
       "source": "GitHub Blog",
       "category": "개발",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-      "summary": "고급 설정에서 옵션을 구성하고 사용자 지정 CodeQL 쿼리를 추가하는 방법을 소개한다. 이 글은 GitHub Blog에 처음 게시되었다.",
+      "published_at": "2026-12-21T17:30:16+00:00",
+      "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "summary": "Git 2.98은 대규모 저장소로의 푸시 속도를 높이고, alternates를 통해 객체를 공유하는 저장소의 성능을 개선한다. 또한 프로젝트는 Git 3.0을 준비하고 있다.",
       "summary_kind": "ai",
-      "title_ko": "Code Scanning에 사용자 지정 CodeQL 쿼리 추가하기"
+      "title_ko": "Git 2.98 하이라이트"
     },
     {
-      "id": "5deaeedc4f145dbf",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "id": "7b4968b29b556a7c",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "summary": "GitHub 직원 5명이 자신의 업무 방식, 자동화하는 일, 그리고 자신만의 기술을 어떻게 만들 수 있는지 공유한다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub 직원들이 매일 사용하는 Copilot 기술은 다음과 같습니다"
+    },
+    {
+      "id": "71e961dcc15b7cd5",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "source": "Google AI Blog",
       "category": "AI",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "excerpt": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "summary": "2026년 연구 비주얼 콜라주에는 주방의 로봇, 벌새, 그리고 Gemini Neon과 Gemma 4를 위한 타일이 포함되어 있다.",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "summary": "9개 주제의 “Tips for” 제목이 맞춤 3D 일상 오브젝트와 함께 순환하는 2026년 요약 배너입니다.",
       "summary_kind": "ai",
-      "title_ko": "구글의 2026년 되돌아보기: 에이전트 시대를 위한 연구 성과"
+      "title_ko": "2026년 가장 유용한 팁과 프롬프트 70가지"
+    },
+    {
+      "id": "e1ac2f73eb91cd74",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "summary": "Cloudflare의 새로운 전 세계적 속도 제한은 고도로 분산된 공격으로부터 원본 서버를 보호한다. 또한 성능을 희생하지 않고 에지 네트워크 전반의 카운터를 동기화하기 위한 계층형 푸시 기반 복제 시스템을 어떻게 구축했는지 설명한다.",
+      "summary_kind": "ai",
+      "title_ko": "전 세계적 속도 제한 소개"
     }
   ]
 }
