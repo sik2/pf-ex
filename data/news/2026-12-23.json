@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T02:27:47.314449+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "e12c09c1f45ab133",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-22T20:50:57+00:00",
+      "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature o…",
+      "summary": "AI 에이전트는 개별 요청만 보면 무해해 보이는 요청들로 애플리케이션을 탐색한다. 자율 WAF는 수 분에 걸친 영역의 트래픽 행동을 관찰해 공격 캠페인과 이상 징후를 찾아내고 이를 막기 위한 규칙을 권장한다.",
+      "summary_kind": "ai",
+      "title_ko": "자율 WAF 소개: 공격은 패턴 속에 있다"
+    },
+    {
+      "id": "e758e34902196725",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-22T18:28:16+00:00",
+      "excerpt": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "summary": "Cloudflare Realtime은 전 세계에서 고성능 실시간 제품을 구동한다. 2025년 트래픽 급증으로 장애가 발생한 뒤, 엣지에서 eBPF 소켓 필터를 사용한 자체 안티-DoS 방어를 구축했다.",
+      "summary_kind": "ai",
+      "title_ko": "Cloudflare Realtime를 위한 UDP 플러드 방어를 구축한 방법"
+    },
+    {
+      "id": "4d01301b1d80e278",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-22T17:10:18+00:00",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "summary": "12월 1일 이후 사고 대응 호출이 3,000% 증가했으며, 공격자들은 비운영 사이트, API, 탈취한 토큰을 대상으로 에이전트 프레임워크를 배포하고 있다. 이런 공격이 어떻게 전개되는지와 차단 방법을 설명한다.",
+      "summary_kind": "ai",
+      "title_ko": "전선에서 얻은 교훈: AI 기반 사이버 공격에 맞서는 방어"
+    },
+    {
+      "id": "c0c57f6011b7b19b",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-22T16:00:00+00:00",
+      "excerpt": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog.",
+      "summary": "이 글은 자기 개선형 분석 에이전트를 향한 첫걸음이라고 소개한다. 또한 해당 게시물이 The GitHub Blog에 처음 게재되었다고 전한다.",
+      "summary_kind": "ai",
+      "title_ko": "데이터 분석 에이전트가 요청 사이에 학습할 수 있다면 어떨까?"
+    },
+    {
+      "id": "48857fa8de9b8c02",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-21T17:30:16+00:00",
+      "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog.",
+      "summary": "Git 2.98은 대규모 저장소로의 푸시 속도를 높이고, alternates를 통해 객체를 공유하는 저장소의 성능을 개선한다. 또한 프로젝트는 Git 3.0을 준비하고 있다.",
+      "summary_kind": "ai",
+      "title_ko": "Git 2.98 하이라이트"
+    },
+    {
+      "id": "7b4968b29b556a7c",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
+      "summary": "GitHub 직원 5명이 자신의 업무 방식, 자동화하는 일, 그리고 자신만의 기술을 어떻게 만들 수 있는지 공유한다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub 직원들이 매일 사용하는 Copilot 기술은 다음과 같습니다"
+    },
+    {
+      "id": "71e961dcc15b7cd5",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "excerpt": "Animated 2026 roundup banner cycling “Tips for” headlines across nine topics beside matching 3D everyday objects.",
+      "summary": "9개 주제의 “Tips for” 제목이 맞춤 3D 일상 오브젝트와 함께 순환하는 2026년 요약 배너입니다.",
+      "summary_kind": "ai",
+      "title_ko": "2026년 가장 유용한 팁과 프롬프트 70가지"
+    },
+    {
+      "id": "e1ac2f73eb91cd74",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "summary": "Cloudflare의 새로운 전 세계적 속도 제한은 고도로 분산된 공격으로부터 원본 서버를 보호한다. 또한 성능을 희생하지 않고 에지 네트워크 전반의 카운터를 동기화하기 위한 계층형 푸시 기반 복제 시스템을 어떻게 구축했는지 설명한다.",
+      "summary_kind": "ai",
+      "title_ko": "전 세계적 속도 제한 소개"
+    }
+  ]
+}
