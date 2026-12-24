@@ -1,8 +1,20 @@
 {
-  "date": "2026-12-23",
-  "generated_at": "2026-12-23T02:27:47.314449+00:00",
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T02:41:34.166905+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "4c94ebec3870de97",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "category": "인프라",
+      "published_at": "2026-12-23T20:11:04+00:00",
+      "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+      "summary": "표준 프리필-디코드 분리 방식은 대규모 멀티모달 LLM 서비스에 충분하지 않다. 토크나이저와 비전 인코더를 분리해 더 효율적인 라우팅과 더 높은 처리량을 가능하게 한 방법을 소개한다.",
+      "summary_kind": "ai",
+      "title_ko": "프리필-디코드를 넘어: TEPD 분리를 통한 오픈 웨이트 멀티모달 LLM 확장"
+    },
     {
       "id": "e12c09c1f45ab133",
       "title": "Introducing Autonomous WAF: The attack is in the pattern",
