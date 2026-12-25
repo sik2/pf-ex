@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "attempted_at": "2026-12-24T02:42:12.055236+00:00",
+  "attempted_at": "2026-12-25T02:37:36.688679+00:00",
   "articles": [
     {
       "id": "4c94ebec3870de97",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 74
     },
     {
@@ -23,7 +23,7 @@
     {
       "id": "4d01301b1d80e278",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 136
     },
     {
@@ -31,30 +31,6 @@
       "ok": true,
       "cached": true,
       "paragraphs": 40
-    },
-    {
-      "id": "48857fa8de9b8c02",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 54
-    },
-    {
-      "id": "7b4968b29b556a7c",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 69
-    },
-    {
-      "id": "71e961dcc15b7cd5",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 143
-    },
-    {
-      "id": "e1ac2f73eb91cd74",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 36
     }
   ]
 }
