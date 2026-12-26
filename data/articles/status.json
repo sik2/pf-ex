@@ -1,36 +1,12 @@
 {
   "ok": true,
-  "attempted_at": "2026-12-25T02:37:36.688679+00:00",
+  "attempted_at": "2026-12-26T02:22:18.251260+00:00",
   "articles": [
     {
       "id": "4c94ebec3870de97",
       "ok": true,
       "cached": true,
       "paragraphs": 74
-    },
-    {
-      "id": "e12c09c1f45ab133",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 61
-    },
-    {
-      "id": "e758e34902196725",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 41
-    },
-    {
-      "id": "4d01301b1d80e278",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 136
-    },
-    {
-      "id": "c0c57f6011b7b19b",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 40
     }
   ]
 }
