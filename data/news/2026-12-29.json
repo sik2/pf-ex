@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T04:14:14.461604+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "4ce32e5154aa2fd7",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack…",
+      "summary": "GitHub에서 내부 DNS 조회가 실패했을 때, 원인 파악이 항상 간단하지는 않았다. 문제는 리졸버, 권한 있는 DNS 서버, 또는 레코드 동기화 시스템에 있을 수 있었다.",
+      "summary_kind": "ai",
+      "title_ko": "GitHub의 DNS 재설계: 더 단순하고 더 견고한 스택 구축"
+    },
+    {
+      "id": "bb655b0433d72ed2",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-28T16:00:00+00:00",
+      "excerpt": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+      "summary": "배경색이 바뀌는 애니메이션과 함께 ‘2027’이 표시되며, 0 자리에 다양한 제품이 하나씩 나타나고 각 제품 위에는 Google 검색창이 놓여 있다.",
+      "summary_kind": "ai",
+      "title_ko": "Search로 2027년 결심을 지키는 6가지 방법"
+    }
+  ]
+}
