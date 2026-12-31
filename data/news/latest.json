@@ -1,8 +1,20 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T02:44:26.458889+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T02:47:22.844069+00:00",
   "max_age_hours": 72,
   "items": [
+    {
+      "id": "15d0de84236a8e3f",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "excerpt": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "summary": "GitHub Blog 독자들이 에이전트를 활용해 개발하고 반복적인 작업을 자동화하는 데 참고한 이야기들을 다시 소개한다. 이 게시물은 The GitHub Blog에 처음 게재되었다.",
+      "summary_kind": "ai",
+      "title_ko": "코딩 에이전트, 자동화, 그리고 Git의 내부: 2026년 최고의 블로그 게시물"
+    },
     {
       "id": "b0c49d2403a8341e",
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
