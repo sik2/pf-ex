@@ -1,0 +1,55 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T02:46:26.858051+00:00",
+  "max_age_hours": 72,
+  "items": [
+    {
+      "id": "15d0de84236a8e3f",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-30T16:00:00+00:00",
+      "excerpt": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog.",
+      "summary": "GitHub Blog 독자들이 에이전트를 활용해 개발하고 반복적인 작업을 자동화하는 데 참고한 이야기들을 다시 소개한다. 이 게시물은 The GitHub Blog에 처음 게재되었다.",
+      "summary_kind": "ai",
+      "title_ko": "코딩 에이전트, 자동화, 그리고 Git의 내부: 2026년 최고의 블로그 게시물"
+    },
+    {
+      "id": "b0c49d2403a8341e",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
+      "category": "개발",
+      "published_at": "2026-12-29T16:00:00+00:00",
+      "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared fi…",
+      "summary": "bcrypt 공동 개발자가 캐나다에서 암호화 코드를 작성한 이야기, 해커톤의 기원으로 여겨지는 일, Google Safe Browsing, AI 에이전트 보안, 사이버 보안 EDM, 그리고 forge에 대해 이야기한다. 해당 글은 Niels Provos가 bcrypt, 허니팟, AI 에이전트, 그리고 일이 잘못되는 방식을 상상하기에 대해 다룬다고 소개한다.",
+      "summary_kind": "ai",
+      "title_ko": "Niels Provos의 bcrypt, 허니팟, AI 에이전트, 그리고 일이 잘못되는 방식을 상상하기"
+    },
+    {
+      "id": "2270658696fa7f50",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "summary": "어두운 격자 위에 애니메이션된 3D 색상 블록이 배치되어 있고, 그 위에 Google 제품, 하드웨어, AI 출시 비주얼이 표시된다.",
+      "summary_kind": "ai",
+      "title_ko": "2026년 우리의 가장 큰 발표 60가지"
+    },
+    {
+      "id": "3a38614c1e110685",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "source": "Google AI Blog",
+      "category": "AI",
+      "published_at": "2026-12-29T15:00:00+00:00",
+      "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "summary": "곡선형 아치가 프론티어 및 크리에이티브 모델을 강조하며 Gemini Titanium, Nano Banana 3, Lyria 4 카드 위에 표시되어 있다.",
+      "summary_kind": "ai",
+      "title_ko": "2026년 12월에 발표한 최신 AI 소식"
+    }
+  ]
+}

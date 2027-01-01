@@ -1,11 +1,11 @@
 {
   "ok": true,
-  "attempted_at": "2026-12-31T02:47:33.803544+00:00",
+  "attempted_at": "2027-01-01T02:46:27.613287+00:00",
   "articles": [
     {
       "id": "15d0de84236a8e3f",
       "ok": true,
-      "cached": false,
+      "cached": true,
       "paragraphs": 25
     },
     {
@@ -25,18 +25,6 @@
       "ok": true,
       "cached": true,
       "paragraphs": 22
-    },
-    {
-      "id": "4ce32e5154aa2fd7",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 34
-    },
-    {
-      "id": "bb655b0433d72ed2",
-      "ok": true,
-      "cached": true,
-      "paragraphs": 15
     }
   ]
 }
